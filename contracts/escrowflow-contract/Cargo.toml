@@ -1,0 +1,16 @@
+[package]
+name = "escrowflow-contract"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Soroban escrow smart contract for the EscrowFlow freelance escrow platform."
+
+[lib]
+name = "escrowflow_contract"
+crate-type = ["cdylib"]
+
+[dependencies]
+soroban-sdk = "0.15.0"
+
+[features]
+default = []
